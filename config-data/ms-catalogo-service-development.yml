@@ -5,7 +5,7 @@ spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/ms_catalogo
     username: postgres
-    password: TU_CONTRASEÑA_POSTGRESQL
+    password: 135791113
     driver-class-name: org.postgresql.Driver
 
   jpa:
